@@ -35,6 +35,14 @@ I'm currently strengthening my skills in frontend and backend development, explo
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HelenMisganaw512&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HelenMisganaw512&layout=compact&theme=tokyonight&hide_border=true)
+
 ### 🤝 Let's Connect
 
 I'm always open to learning, collaborating, and connecting with fellow developers!
