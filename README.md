@@ -1,3 +1,5 @@
+![Helen Misganaw - GitHub Banner](./github-banner.png)
+
 # Hi, I'm Helen! 👋
 
 ### 🎓 Software Engineering Student | Full-Stack Developer
